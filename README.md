@@ -6,13 +6,10 @@
 
 ## 🔗 Canlı Demo
 
-**[RONIN: Küllerin Yolu'nu oyna →](https://ronin-kullerin-yolu-7f8x.arcada.app/)**
+- **Oyna:** [RONIN: Küllerin Yolu](https://ronin-kullerin-yolu-7f8x.arcada.app/)
+- **🎥 Tanıtım videosu:** [Google Drive'da izle](https://drive.google.com/file/d/1mRSKsjIVj_cxyW1CcQ3vYYwlnETtijRb/view?usp=sharing)
 
 > **Dağıtım notu:** AWS üzerinde yayınlama sırasında karşılaşılan teknik sorunlar nedeniyle uygulama şu anda AWS canlı ortamında değil; demo bağlantısı üzerinden erişilebilir. Repoda Vercel dağıtımı için temel yapılandırma (`vercel.json`) bulunuyor.
-
-## 🎥 Site Tanıtım Videosu
-
-[▶️ RONIN: Küllerin Yolu tanıtım videosunu Google Drive'da aç](https://drive.google.com/file/d/1mRSKsjIVj_cxyW1CcQ3vYYwlnETtijRb/view?usp=sharing)
 
 ## 📖 Proje Hakkında
 
