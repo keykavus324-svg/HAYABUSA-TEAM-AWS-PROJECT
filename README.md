@@ -71,3 +71,25 @@ export default defineConfig([
   },
 ])
 ```
+
+## Dağıtım — AWS Amplify Hosting
+
+Bu proje Vite SPA'sıdır: `npm run build` çalıştırıldığında çıktı `dist/` dizininde üretilir. Amplify kurulumu `amplify.yml` dosyasını otomatik okur.
+
+1. AWS Console → **Amplify Hosting** → **Host a web app** → GitHub hesabını seçin (`keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT`), branch olarak `main`.
+2. Build ayarları `amplify.yml`'den gelir; gerekirse build command `npm run build` olduğundan emin olun.
+3. Ortam değişkenlerini (`.env.example` dosyasına bakın) **ilk build'den önce** *Settings → Environment variables* ekleyin.
+4. Dağıtım tamamlandığında `https://main.<app-id>.amplifyapp.com` adresi canlı olur.
+
+Not: Vite 7, Node 20.19+ veya 22.12+ gerektirir. Amplify'un seçtiği Node sürümü eskiyse build `engine` hatası verir; o zaman *Environment → Runtime* ayarından 22.x seçin.
+
+## Ortam değişkenleri
+
+| Değişken | Build'de gerekli mi? | Açıklama |
+|---|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | Hayır | Supabase proje URL'si |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Hayır | Supabase anon anahtarı |
+| `SUPABASE_SERVICE_ROLE_KEY` | Hayır | **Gizli** — yalnızca `api/` tarafında kullanılır |
+| `FULLSTACK_PROJECT_REF` | Hayır | `api/db-wake.js` için proje referansı |
+| `FULLSTACK_RESTORE_API_URL` | Hayır | `api/db-wake.js` için restore API adresi |
+
