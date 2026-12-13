@@ -93,3 +93,11 @@ Not: Vite 7, Node 20.19+ veya 22.12+ gerektirir. Amplify'un seçtiği Node sür�
 | `FULLSTACK_PROJECT_REF` | Hayır | `api/db-wake.js` için proje referansı |
 | `FULLSTACK_RESTORE_API_URL` | Hayır | `api/db-wake.js` için restore API adresi |
 
+
+## Canlı demo
+
+Proje şu adreste yayında ve çalışıyor:
+
+**https://ronin-kullerin-yolu-7f8x.arcada.app/**
+
+Not: Bu adres üçüncü parti bir önizleme barındırıcısıdır; resmi dağıtım için yukarıdaki AWS Amplify veya GitHub Pages adımlarını kullanın.
