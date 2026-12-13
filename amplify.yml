@@ -1,0 +1,23 @@
+version: 1
+
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci --no-audit --no-fund
+    build:
+      commands:
+        - npm run build
+  artifacts:
+    baseDirectory: dist
+    files:
+      - "**/*"
+  cache:
+    paths:
+      - node_modules/**/*
+
+# SPA fallback: sayfa yenilemelerinde (ör. /sanat/ronin) 404 yerine index.html döndür.
+customRules:
+  - source: "<!DOCTYPE html|<html|<head|<body"
+    targets:
+      - "/index.html"

@@ -1,0 +1,84 @@
+{
+  "art": [
+    {"id":"ronin","sort_order":1,"kind":"key","focus":77,"name":{"tr":"Sürgündeki Rōnin","en":"The Exiled Rōnin"},"details":null},
+    {"id":"miko","sort_order":2,"kind":"key","focus":79,"name":{"tr":"Kızıl Turna","en":"The Crimson Crane"},"details":null},
+    {"id":"shogun","sort_order":3,"kind":"key","focus":77,"name":{"tr":"Son Muhafız","en":"The Last Guardian"},"details":null},
+    {"id":"embers","sort_order":4,"kind":"world","focus":84,"name":{"tr":"Kiri Geçidi","en":"Kiri Pass"},"details":{"x":14,"y":74,"film":12.32,"note":{"tr":"Ren yedi yıl sonra bu kapıdan geçtiğinde taşlar hâlâ sıcaktı. Rüzgâr, avucundaki kızıl turnayı vadiye taşıdı.","en":"When Ren returned after seven years, the stones beneath the gate were still warm. A gust carried the crimson crane into the valley."}}},
+    {"id":"lanterns","sort_order":5,"kind":"world","focus":79,"name":{"tr":"Fener Nehri","en":"River of Lanterns"},"details":{"x":27,"y":45,"film":18.1,"note":{"tr":"Kaede her fenere kayıp birinin adını yazar. Her gece tek bir fener akıntıya karşı yol alır. Üzerinde hiç yazı yoktur.","en":"Kaede writes a missing person’s name on each lantern. Every night one lantern floats upstream. Its paper is blank."}}},
+    {"id":"fortress","sort_order":6,"kind":"world","focus":68,"name":{"tr":"Kara Kale","en":"The Black Keep"},"details":{"x":39,"y":16,"film":27,"note":{"tr":"Masaru boş kalenin kapısında tek başına nöbet tutar. Her çan sesinde avluda bir anlığına binlerce ayak sesi yankılanır.","en":"Masaru stands alone at the gates of the empty keep. Each toll of the bell fills the courtyard with a thousand footsteps."}}},
+    {"id":"mirror","sort_order":7,"kind":"world","focus":80,"name":{"tr":"Ayna Gölü","en":"Mirror Lake"},"details":{"x":72,"y":28,"film":22.3,"note":{"tr":"Gölün kıyısında kimse kendi yüzünü göremez. Su durulduğunda karşında en çok özlediğin kişi belirir.","en":"No one sees their own face in this lake. When the water settles, it shows you the person you miss most."}}},
+    {"id":"sanctuary","sort_order":8,"kind":"world","focus":85,"name":{"tr":"Çan Tapınağı","en":"Temple of the Bell"},"details":{"x":59,"y":59,"film":24.08,"note":{"tr":"Dağın tepesindeki çanın ipi, Hana’nın parmaklarında kızıl bir iz bırakmış. Her vuruşta vadinin son saati başa sarıyor.","en":"The rope has left a red line across Hana’s fingers. Each time the mountaintop bell rings, the valley’s final hour begins again."}}},
+    {"id":"dawn","sort_order":9,"kind":"world","focus":63,"name":{"tr":"Kiri’de Şafak","en":"Dawn over Kiri"},"details":{"x":85,"y":74,"film":43.8,"note":{"tr":"Kiri’nin doğu kıyısında rüzgâr bir anlığına diner. Eskiden Hana ile Ren, ilk ışıkta turnaları buradan uçururdu.","en":"For a moment, the wind falls still on Kiri’s eastern shore. Hana and Ren used to release their paper cranes here at first light."}}},
+    {"id":"ren","sort_order":10,"kind":"portrait","focus":41,"name":{"tr":"Ren","en":"Ren"},"details":{"kanji":"蓮","role":{"tr":"Efendisiz samuray","en":"The masterless samurai"},"bio":{"tr":"Kiri’deki yangının ardından adını ve yurdunu geride bıraktı. Yedi yıldır taşıdığı tek hatıra, kız kardeşi Hana’nın atkısı. Şimdi rüzgâr onu ilk kez evine çağırıyor.","en":"Ren left his name and homeland behind after the fire in Kiri. For seven years he has carried just one keepsake, his sister Hana’s scarf. Now, for the first time, the wind is calling him home."}}},
+    {"id":"kaede","sort_order":11,"kind":"portrait","focus":35,"name":{"tr":"Kaede","en":"Kaede"},"details":{"kanji":"楓","role":{"tr":"Fenerlerin bekçisi","en":"Keeper of lanterns"},"bio":{"tr":"Her gece nehre bir fener bırakıyor. Her fenerde Kiri’nin kayıp sakinlerinden birinin adı yazılı. Kaede, o geceye dair herkesten bir sır saklıyor.","en":"Each night she sets a lantern adrift, inscribed with the name of someone lost in Kiri. Of all the stories Kaede knows about that night, there is one she has kept to herself."}}},
+    {"id":"masaru","sort_order":12,"kind":"portrait","focus":40,"name":{"tr":"Masaru","en":"Masaru"},"details":{"kanji":"勝","role":{"tr":"Kara Kale’nin generali","en":"General of the Black Keep"},"bio":{"tr":"Bir zamanlar binlerce kişiye komuta etti. Artık boş bir kalenin kapısında tek başına nöbet tutuyor. Sırrını, zırhının altında taşıdığı küçük bir deftere emanet etti.","en":"Once he commanded thousands. Now he stands alone at the gates of an empty castle. He has entrusted his secret to a small ledger worn beneath his armour."}}},
+    {"id":"first-step","sort_order":13,"kind":"seal","focus":50,"name":{"tr":"İlk Adım","en":"First Step"},"details":{"metric":"metres","goal":1,"task":{"tr":"İlk koşunu tamamla.","en":"Finish your first run."}}},
+    {"id":"seven-cranes","sort_order":14,"kind":"seal","focus":63,"name":{"tr":"Yedi Turna","en":"Seven Cranes"},"details":{"metric":"cranes","goal":7,"task":{"tr":"Bir koşuda 7 turna topla.","en":"Collect 7 cranes in one run."}}},
+    {"id":"far-shore","sort_order":15,"kind":"seal","focus":55,"name":{"tr":"Uzak Yaka","en":"Far Shore"},"details":{"metric":"metres","goal":225,"task":{"tr":"Tek koşuda 225 metreye ulaş.","en":"Reach 225 metres in one run."}}},
+    {"id":"guiding-light","sort_order":16,"kind":"seal","focus":64,"name":{"tr":"Yol Gösteren Işık","en":"Guiding Light"},"details":{"metric":"endings","goal":1,"task":{"tr":"Hikâyede ilk sonunu keşfet.","en":"Discover your first story ending."}}},
+    {"id":"two-reflections","sort_order":17,"kind":"seal","focus":50,"name":{"tr":"İki Yansıma","en":"Two Reflections"},"details":{"metric":"endings","goal":2,"task":{"tr":"İki farklı hikâye sonuna ulaş.","en":"Find two different story endings."}}},
+    {"id":"dawn-bell","sort_order":18,"kind":"seal","focus":52,"name":{"tr":"Şafak Çanı","en":"Dawn Bell"},"details":{"metric":"endings","goal":3,"task":{"tr":"Üç hikâye sonunu da keşfet.","en":"Discover all three endings."}}}
+  ],
+  "chapters": [
+    {
+      "id":"prologue", "step":0, "art_id":"embers",
+      "title":{"tr":"Kâğıttan bir\nçağrı.","en":"A summons\nin paper."},
+      "story":{"tr":"Kiri Vadisi yanarken Ren, kız kardeşi Hana’yı geride bıraktı. Yedi yıl sonra rüzgâr, sürgündeki rōnine Hana’nın katladığı kızıl bir turna getirir.\n\nKanadında tek bir satır var: “Şafaktan önce beni bul.”","en":"When Kiri Valley burned, Ren left his sister Hana behind. Seven years later, the wind brings the exiled rōnin a crimson paper crane, folded by Hana herself.\n\nA single line is written on its wing: “Find me before dawn.”"},
+      "choices":[]
+    },
+    {
+      "id":"gate", "step":1, "art_id":"embers",
+      "title":{"tr":"Kızıl Geçit","en":"The Crimson Gate"},
+      "story":{"tr":"Yedi yıl önce yangında kaybettiğin kız kardeşin Hana’dan bir kâğıt turna geldi. “Şafaktan önce beni bul.” Kiri Geçidi’nde rüzgâr turnayı elinden alıyor. Nehirde yüzlerce fener yanarken kalenin çanı Hana’nın ezgisini çalıyor.","en":"A paper crane has arrived from your sister Hana, lost in the fire seven years ago. “Find me before dawn.” At Kiri Pass, the wind tears the crane from your hand. Hundreds of lanterns light up the river. The castle bell rings out Hana’s tune."},
+      "choices":[{"to":"river","label":{"tr":"Fenerleri takip et","en":"Follow the lanterns"}},{"to":"keep","label":{"tr":"Kaleye çık","en":"Ascend to the keep"}}]
+    },
+    {
+      "id":"river", "step":2, "art_id":"lanterns",
+      "title":{"tr":"Kaede’nin Sırrı","en":"Kaede’s Secret"},
+      "story":{"tr":"İskelede Kaede seni bekliyor. “Ren, burada yedi yıl geçmedi. Her gece yangından önceki son saati yaşıyoruz. Hana çanı çaldıkça kimse yok olmuyor.” Sana boş bir fener uzatıyor. “Kardeşini görmek istersen göle bak. Elini tutmak istersen tapınağa git.”","en":"Kaede waits on the pier. “Seven years haven’t passed here, Ren. Every night we relive the last hour before the fire. As long as Hana rings the bell, nobody fades.” She hands you a blank lantern. “Look into the lake to see your sister. Go to the temple to hold her hand.”"},
+      "choices":[{"to":"lake","label":{"tr":"Ayna Gölü’ne in","en":"Visit Mirror Lake"}},{"to":"bell","label":{"tr":"Tapınağa git","en":"Enter the temple"}}]
+    },
+    {
+      "id":"keep", "step":2, "art_id":"fortress",
+      "title":{"tr":"Boş Kalenin Nöbetçisi","en":"The Solitary Guard"},
+      "story":{"tr":"General Masaru, kapıyı sonuna kadar açıyor. Avluda tek bir ayak izi yok. “Yangını durduramadım, Ren. Hana da köyün son saatini çanın içine sakladı. Gün doğarsa hepimizi unutacaksın.” Önüne küçük bir defter ve göle açılan kapının anahtarını bırakıyor.","en":"General Masaru opens the gates wide. Not one footprint marks the courtyard. “I couldn’t stop the fire, Ren. Hana hid our village’s last hour inside the bell. If the sun rises, you’ll forget us all.” He offers a small ledger and the key to the lake gate."},
+      "choices":[{"to":"ledger","label":{"tr":"Defteri aç","en":"Read the ledger"}},{"to":"lake","label":{"tr":"Göl yoluna sap","en":"Take the lake path"}}]
+    },
+    {
+      "id":"lake", "step":3, "art_id":"mirror",
+      "title":{"tr":"Sudaki Yüz","en":"A Face in the Water"},
+      "story":{"tr":"Suya eğildiğinde kendi yüzün yerine Hana’yı görüyorsun. “Çok yoruldum, ağabey. Birimiz çanı çalmaya devam ederse diğeri buradan çıkabilir.” Kızıl turna tekrar eline konuyor. “Ama onu suya bırakırsan sabah olur. İkimiz de unuturuz.”","en":"You kneel by the water and see Hana’s face instead of your own. “I’m tired, brother. If one of us stays to ring the bell, the other can leave.” The crimson crane lands in your hand. “But let it touch the water and morning will come. We’ll both forget.”"},
+      "choices":[{"to":"keeper","label":{"tr":"Hana’nın yerini al","en":"Take Hana’s place"}},{"to":"release","label":{"tr":"Turnayı suya bırak","en":"Let the crane go"}}]
+    },
+    {
+      "id":"bell", "step":3, "art_id":"sanctuary",
+      "title":{"tr":"Son Vuruş","en":"The Last Chime"},
+      "story":{"tr":"Çanın ipini tutan elleri tanıyorsun. Hana’nın parmakları titriyor. “Kiri’yi kimse unutmasın diye çaldım. Ama artık gücüm kalmadı.” Kaede’nin feneri avucunda ısınıyor. Ya anıları çanın içinde tutmak yerine nehirle dağların ötesine gönderebilseydin?","en":"You recognise the hands on the rope. Hana’s fingers are trembling. “I rang it so nobody would forget Kiri. But I can’t hold on.” Kaede’s lantern grows warm in your palm. What if you could send the memories beyond the mountains instead of keeping them inside the bell?"},
+      "choices":[{"to":"keeper","label":{"tr":"İpi devral","en":"Take the rope"}},{"to":"names","label":{"tr":"Fenerlere isimleri yaz","en":"Inscribe the lanterns"}}]
+    },
+    {
+      "id":"ledger", "step":3, "art_id":"shogun",
+      "title":{"tr":"Son Sayfa","en":"The Final Page"},
+      "story":{"tr":"Masaru her gece kaybolanların adlarını yazmış. Son sayfada Hana’nın el yazısı var: “Bir adı hatırlayan son kişi de onu unuttuğunda bir ev söner.” Pencereden bakıyorsun. Nehirdeki fenerler birer birer kararıyor.","en":"Every night Masaru has written down the names of the lost. On the last page you find Hana’s handwriting. “When the last person who remembers a name forgets it, a home goes dark.” Through the window you watch the lanterns go out, one by one."},
+      "choices":[{"to":"names","label":{"tr":"Sayfalardan fener yap","en":"Fold the pages into lanterns"}},{"to":"release","label":{"tr":"Defteri kapat ve veda et","en":"Close the book and say goodbye"}}]
+    },
+    {
+      "id":"keeper", "step":4, "art_id":"ronin",
+      "title":{"tr":"Sonsuz Nöbet","en":"Eternal Vigil"},
+      "story":{"tr":"Hana’nın ellerini usulca ipten ayırıyorsun. Kız kardeşin geçidi aşana kadar çanı çalıyorsun. Sonra bir kez daha. Bir kez daha. Kiri’de gece hiç bitmiyor. Yıllar sonra, uzak bir köyde yaşlı bir kadın hâlâ her akşam senin için kızıl bir turna katlıyor.","en":"You gently lift Hana’s hands from the rope. You ring the bell until your sister crosses the pass. Then once more. And again. Night never ends in Kiri. Years later, in a distant village, an old woman still folds a crimson crane for you every evening."},
+      "choices":[]
+    },
+    {
+      "id":"release", "step":4, "art_id":"dawn",
+      "title":{"tr":"İlk Sabah","en":"First Morning"},
+      "story":{"tr":"Çan susuyor. Avucunda kâğıttan kalan tek şey bir damla mürekkep. Hana’nın yüzü, ardından adı sisle birlikte siliniyor. Kiri’de yedi yılın ilk sabahı. Boynundaki kırmızı atkıyı biraz daha sıkı sarıyor, neden ağladığını bilmeden gün ışığına doğru yürüyorsun.","en":"The bell falls silent. A drop of ink is all that remains of the paper in your hand. Hana’s face, then her name, dissolve into the mist. The first morning in seven years. You pull your red scarf a little tighter and walk into the light, not knowing why you’re crying."},
+      "choices":[]
+    },
+    {
+      "id":"names", "step":4, "art_id":"lanterns",
+      "title":{"tr":"Bin Işık","en":"A Thousand Lights"},
+      "story":{"tr":"Her fener bir ismi dağların ötesine taşıyor. Uzak evlerin pencerelerinde ışıklar yanarken Hana çanın ipini bırakıyor. Sessizlikte, ilk kez bütün köyün nefes aldığını duyuyorsun. “Hatırlıyor musun?” diye fısıldıyor. Cevap yerine ikinizin ezgisini mırıldanıyorsun.","en":"Each lantern carries a name beyond the mountains. As distant windows light up, Hana lets go of the rope. In the silence you hear the entire village breathe. “Do you remember?” she whispers. In answer, you hum the tune she taught you."},
+      "choices":[]
+    }
+  ]
+}

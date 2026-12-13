@@ -1,0 +1,20 @@
+[
+  {
+    "id":"guren","ord":1,"name":"Guren","epithet":{"tr":"Kül İfriti","en":"Oni of Ash"},"realm":{"tr":"Köz Avlusu","en":"Court of Embers"},
+    "bio":{"tr":"Kiri’nin ilk kapısında ateşin efendisi nöbet tutuyor. Guren’in pençelerinden sıyrıl, alev dalgasını ona geri yansıt.","en":"The lord of fire guards the first gate of Kiri. Evade Guren’s claws and turn his wave of fire against him."},
+    "life":1210,"power":17,"color":"#ff622b","flare":"#ffc466",
+    "moves":{"calm":["claw","rift","nova","claw","embers"],"fury":["embers","rift","nova","cross","claw","nova"]}
+  },
+  {
+    "id":"yukari","ord":2,"name":"Yukari","epithet":{"tr":"Ay Tilkisi","en":"Fox of the Moon"},"realm":{"tr":"Donmuş Mabet","en":"Frozen Shrine"},
+    "bio":{"tr":"Dokuz kuyruklu Yukari ay ışığını buza çeviriyor. Buz çemberlerinin arasından geç, tilkinin büyüsünü kır.","en":"The nine-tailed Yukari turns moonlight into ice. Weave between her rings of frost and break the fox’s spell."},
+    "life":1540,"power":19,"color":"#59d7ff","flare":"#b9fff9",
+    "moves":{"calm":["frost","rake","tide","nova","mirror"],"fury":["rake","frost","mirror","nova","tide","cross","frost"]}
+  },
+  {
+    "id":"raiko","ord":3,"name":"Raikō","epithet":{"tr":"Fırtına Ejderi","en":"Storm Dragon"},"realm":{"tr":"Gök Zirvesi","en":"Heaven’s Peak"},
+    "bio":{"tr":"Son kapının ardında Raikō’nun fırtınası kopuyor. Şimşeklerin arasındaki boşluğu bul, ruh gücünle ejderhayı alt et.","en":"Beyond the last gate, Raikō’s storm rages. Find an opening between the lightning strikes and unleash your spirit on the dragon."},
+    "life":1880,"power":21,"color":"#bd83ff","flare":"#ffe699",
+    "moves":{"calm":["thunder","cross","rift","nova","rake"],"fury":["thunder","cross","nova","rake","thunder","tide","nova","mirror"]}
+  }
+]
