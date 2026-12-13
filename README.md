@@ -1,103 +1,115 @@
-# React + TypeScript + Vite
+# ⚔️ RONIN — Küllerin Yolu
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> *"Şafaktan önce beni bul."*
+>
+> Yedi yıl önce yanan Kiri Vadisi'nden kaçan efendisiz samuray **Ren**, kız kardeşi **Hana**'nın katladığı kızıl bir turnanın peşinde evine dönüyor. **Küllerin Yolu**, hikâyeyi okuduğunuz, karakterleri tanıdığınız, 3B sonsuz koşu oyununu oynadığınız ve boss savaşlarına girdiğiniz interaktif bir dijital hikâye deneyimidir.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔗 Canlı Demo
 
-## React Compiler
+**👉 Uygulamayı hemen deneyin: [https://ronin-kullerin-yolu-7f8x.arcada.app/](https://ronin-kullerin-yolu-7f8x.arcada.app/)**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> **Not:** Projenin AWS Amplify üzerinde yayınlanması planlanıyordu; ancak teknik sebeplerden dolayı (canlı ortamda yaşanan bazı teknik sorunlar vb.) dağıtım AWS'ye yapılamadı. Bu nedenle uygulama, üçüncü parti bir önizleme barındırıcısı üzerinde yayındadır. AWS Amplify dağıtım yapılandırması (`amplify.yml`) repo içinde hazır beklemektedir.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 📖 Proje Hakkında
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Küllerin Yolu**, Kaze Studios tarafından geliştirilen, React + TypeScript ile yazılmış tek sayfalık (SPA) interaktif bir hikâye ve mini-oyun deneyimidir. Kullanıcı; sinematik bir girişle başlayan hikâyeyi sesli anlatımla okur, üç oynanabilir karakteri tanır, **"Şafaktan Önce"** adlı 3B sonsuz koşu oyununda kızıl turnaları toplar, üç boss'a karşı savaşır ve Kiri Vadisi'nin altı bölgesini keşfeder.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Proje; Supabase tabanlı bir arka uçla (skorlar, düello kayıtları, yolculuk verileri) ve AWS Amplify / GitHub Pages dağıtım altyapısıyla çalışır.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 💡 İlham Kaynağı
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Proje, Japon samuray kültüründen ve feodal Japonya mitolojisinden ilham almıştır:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- **Rōnin kavramı** — Efendisiz, onuruna bağlı savaşçı arketipi; hikâyenin merkezindeki yalnız yolculuk teması buradan gelir.
+- **Kâğıt turna (origami)** — Japon kültüründe umut, uzun ömür ve dileklerin simgesi olan turna; hikâyede Hana'nın Ren'e bıraktığı mesajın taşıyıcısıdır.
+- **Sumi-e (mürekkep resmi)** — Sitenin mürekkep çizim estetiği ve siyah-kızıl renk paleti, geleneksel Japon mürekkep resim sanatından esinlenmiştir.
+- **Feodal Japonya atmosferi** — Kiri Vadisi, tapınaklar, fener nehirleri ve şafak temaları; anime ve sinematik oyun anlatılarından beslenmiştir.
+- **"Küllerden doğuş" motifi** — Yanan bir vadi, geride bırakılan bir geçmiş ve şafakla gelen ikinci bir şans.
 
-## Dağıtım — AWS Amplify Hosting
+---
 
-Bu proje Vite SPA'sıdır: `npm run build` çalıştırıldığında çıktı `dist/` dizininde üretilir. Amplify kurulumu `amplify.yml` dosyasını otomatik okur.
+## ✨ Proje Özellikleri
 
-1. AWS Console → **Amplify Hosting** → **Host a web app** → GitHub hesabını seçin (`keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT`), branch olarak `main`.
-2. Build ayarları `amplify.yml`'den gelir; gerekirse build command `npm run build` olduğundan emin olun.
-3. Ortam değişkenlerini (`.env.example` dosyasına bakın) **ilk build'den önce** *Settings → Environment variables* ekleyin.
-4. Dağıtım tamamlandığında `https://main.<app-id>.amplifyapp.com` adresi canlı olur.
+| Özellik | Açıklama |
+|---|---|
+| 🎬 **Sinematik Giriş & Fragman** | Müzik ve ses efektleriyle açılan hero bölümü, izlenebilir fragman ve afiş oluşturma aracı |
+| 📖 **Sesli Hikâye Okuyucu** | TR/EN sesli anlatım destekli, bölümlere ayrılmış interaktif hikâye |
+| 🗡️ **Karakterler** | Ren, Kaede ve Masaru — portre, önden/arkadan görünüm ve mühür (seal) detaylarıyla |
+| 🏃 **3B Sonsuz Koşu — "Şafaktan Önce"** | Karakter seçimi, çift sıçrayış, köprü geçişleri ve 7 kızıl turna toplama mekaniği |
+| 👹 **Boss Savaşları** | 3 boss (Guren — Kül İfriti, Yukari, Raiko) ile 3B muhafız savaşları ve yetenek sistemi |
+| 🗺️ **Kiri Atlası** | 6 keşfedilebilir bölge: Kiri Geçidi, Fener Nehri, Kara Kale, Ayna Gölü, Çan Tapınağı, Kiri'de Şafak |
+| 🖼️ **Galeri** | Manzara, afiş ve mühür kategorilerinde filtrelenebilir görsel arşivi |
+| 💾 **Supabase Entegrasyonu** | Koşu skorları, düello ve yolculuk kayıtları için arka uç API'leri (`api/` klasörü) |
+| 📱 **Duyarlı Tasarım** | Mobil ve masaüstü için optimize edilmiş arayüz |
 
-Not: Vite 7, Node 20.19+ veya 22.12+ gerektirir. Amplify'un seçtiği Node sürümü eskiyse build `engine` hatası verir; o zaman *Environment → Runtime* ayarından 22.x seçin.
+---
 
-## Ortam değişkenleri
+## 🖼️ Görsel İçerik
 
-| Değişken | Build'de gerekli mi? | Açıklama |
+| | | |
 |---|---|---|
-| `NEXT_PUBLIC_SUPABASE_URL` | Hayır | Supabase proje URL'si |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Hayır | Supabase anon anahtarı |
-| `SUPABASE_SERVICE_ROLE_KEY` | Hayır | **Gizli** — yalnızca `api/` tarafında kullanılır |
-| `FULLSTACK_PROJECT_REF` | Hayır | `api/db-wake.js` için proje referansı |
-| `FULLSTACK_RESTORE_API_URL` | Hayır | `api/db-wake.js` için restore API adresi |
+| ![Sürgündeki Rōnin](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/ronin.webp) | ![Kızıl Turna](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/miko.webp) | ![Son Muhafız](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/shogun.webp) |
+| *Sürgündeki Rōnin* | *Kızıl Turna* | *Son Muhafız* |
+| ![Kiri Geçidi](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/embers.webp) | ![Fener Nehri](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/lanterns.webp) | ![Kara Kale](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/fortress.webp) |
+| *Kiri Geçidi* | *Fener Nehri* | *Kara Kale* |
+| ![Ayna Gölü](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/mirror.webp) | ![Çan Tapınağı](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/sanctuary.webp) | ![Kiri'de Şafak](https://raw.githubusercontent.com/keykavus324-svg/HAYABUSA-TEAM-AWS-PROJECT/main/public/art/dawn.webp) |
+| *Ayna Gölü* | *Çan Tapınağı* | *Kiri'de Şafak* |
 
+---
 
-## Canlı demo
+## 🛠️ Teknolojiler
 
-Proje şu adreste yayında ve çalışıyor:
+- **React 19 + TypeScript + Vite 7** — Arayüz ve build altyapısı
+- **Tailwind CSS 4** — Stil
+- **Framer Motion** — Animasyonlar
+- **React Router 7** — Sayfa yönlendirme
+- **Supabase** — Veritabanı ve arka uç API'leri
+- **Lucide React** — İkonlar
+- **AWS Amplify Hosting** — Planlanan dağıtım platformu (`amplify.yml` hazır)
 
-**https://ronin-kullerin-yolu-7f8x.arcada.app/**
+---
 
-Not: Bu adres üçüncü parti bir önizleme barındırıcısıdır; resmi dağıtım için yukarıdaki AWS Amplify veya GitHub Pages adımlarını kullanın.
+## 🚀 Kurulum ve Çalıştırma
+
+```bash
+# Bağımlılıkları kurun
+npm install
+
+# Geliştirme sunucusunu başlatın
+npm run dev
+
+# Üretim build'i alın
+npm run build
+```
+
+Ortam değişkenleri için `.env.example` dosyasına bakın (Supabase URL ve anahtarları).
+
+---
+
+## ☁️ Dağıtım — AWS Amplify
+
+Proje, Vite SPA'sıdır; `npm run build` çıktısı `dist/` dizinine üretilir ve `amplify.yml` Amplify tarafından otomatik okunur.
+
+1. AWS Console → **Amplify Hosting** → **Host a web app** → GitHub reposunu (`HAYABUSA-TEAM-AWS-PROJECT`) ve `main` branch'ini seçin.
+2. Ortam değişkenlerini **ilk build'den önce** *Settings → Environment variables* bölümüne ekleyin.
+3. Dağıtım tamamlandığında `https://main.<app-id>.amplifyapp.com` adresi canlı olur.
+
+> Not: Vite 7, Node 20.19+ veya 22.12+ gerektirir. Amplify'ın seçtiği Node sürümü eskiyse *Environment → Runtime* ayarından 22.x seçin.
+
+---
+
+## 👥 Ekip
+
+**Hayabusa Team** — Kaze Studios
+
+---
+
+## 📄 Lisans
+
+Bu proje eğitim amaçlı geliştirilmiştir.
